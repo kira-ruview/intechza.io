@@ -15,6 +15,39 @@
     <img src="assets/rucelium-hero.png" alt="RuCelium — environmental intelligence" width="100%">
   </a>
 </p>
+## Installation & Start — Kali Linux
+
+```bash
+# Install dependencies
+sudo apt update
+sudo apt install -y git curl build-essential python3 python3-pip python3-venv
+
+# Download RuView
+git clone https://github.com/ruvnet/RuView.git
+cd RuView
+
+# Full installation
+chmod +x install.sh
+./install.sh --profile full --yes
+
+# Start RuView
+docker run -p 3000:3000 -p 3001:3001 ruvnet/wifi-densepose:latest
+```
+
+### Open RuView
+
+Open your browser and go to:
+
+```text
+http://localhost:3000
+```
+
+### Check Installation
+
+```bash
+./install.sh --check-only
+```
+
 
 ## **See through walls with WiFi** ##
 
@@ -411,6 +444,8 @@ Browse and install modules at [seed.cognitum.one/store](https://seed.cognitum.on
 | `spiking-tracker` | Brain-inspired tracker that runs on tiny hardware | 16 KB | Hard |
 | `temporal-logic` | Enforces safety rules on live event streams | 12 KB | Hard |
 | `time-series-forecast` | Predict sensor trends using historical patterns | 12 KB | Med |
+#installtion in kali linux 
+
 
 ### 🐝 Swarm &mdash; <sub>11 modules</sub>
 
